@@ -1,0 +1,285 @@
+/* ===== HOME PAGE STYLES ===== */
+
+.home {
+    overflow-x: hidden;
+}
+
+/* ===== FEATURES SECTION ===== */
+.features {
+    background: var(--bg-secondary);
+}
+
+.features__header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto var(--space-12);
+}
+
+.features__badge {
+    margin-bottom: var(--space-4);
+}
+
+.features__title {
+    margin-bottom: var(--space-4);
+}
+
+.features__subtitle {
+    font-size: var(--text-lg);
+    color: var(--text-tertiary);
+}
+
+.features__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+}
+
+/* Feature Card */
+.feature-card {
+    padding: var(--space-8);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-xl);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.feature-card:hover {
+    background: var(--bg-card);
+    box-shadow: var(--card-shadow-hover);
+    transform: translateY(-4px);
+}
+
+.feature-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    font-size: var(--text-3xl);
+    background: var(--primary-100);
+    border-radius: var(--radius-xl);
+    margin-bottom: var(--space-4);
+}
+
+.feature-card:hover .feature-card__icon {
+    background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
+    animation: bounce 0.5s ease;
+}
+
+.feature-card__title {
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-2);
+}
+
+.feature-card__description {
+    font-size: var(--text-sm);
+    color: var(--text-tertiary);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ===== POPULAR TURFS SECTION ===== */
+.popular-turfs {
+    background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+}
+
+.popular-turfs__header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto var(--space-12);
+}
+
+.popular-turfs__badge {
+    margin-bottom: var(--space-4);
+}
+
+.popular-turfs__title {
+    margin-bottom: var(--space-4);
+}
+
+.popular-turfs__subtitle {
+    font-size: var(--text-lg);
+    color: var(--text-tertiary);
+}
+
+.popular-turfs__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: var(--space-6);
+}
+
+.popular-turfs__cta {
+    text-align: center;
+    margin-top: var(--space-12);
+}
+
+/* ===== TESTIMONIALS SECTION ===== */
+.testimonials {
+    background: var(--bg-secondary);
+}
+
+.testimonials__header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto var(--space-12);
+}
+
+.testimonials__badge {
+    margin-bottom: var(--space-4);
+}
+
+.testimonials__title {
+    margin-bottom: var(--space-4);
+}
+
+.testimonials__subtitle {
+    font-size: var(--text-lg);
+    color: var(--text-tertiary);
+}
+
+.testimonials__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+}
+
+/* Testimonial Card */
+.testimonial-card {
+    padding: var(--space-8);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-xl);
+    transition: all var(--transition-base);
+}
+
+.testimonial-card:hover {
+    background: var(--bg-card);
+    box-shadow: var(--card-shadow);
+    transform: translateY(-4px);
+}
+
+.testimonial-card__stars {
+    font-size: var(--text-lg);
+    margin-bottom: var(--space-4);
+}
+
+.testimonial-card__content {
+    font-size: var(--text-base);
+    font-style: italic;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-6);
+}
+
+.testimonial-card__author {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.testimonial-card__avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-full);
+    object-fit: cover;
+}
+
+.testimonial-card__name {
+    font-size: var(--text-base);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.testimonial-card__role {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+}
+
+/* ===== CTA SECTION ===== */
+.cta {
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--primary-50) 100%);
+    padding-bottom: var(--space-32);
+}
+
+.cta__card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-8);
+    padding: var(--space-12);
+    background: linear-gradient(135deg, var(--primary-600) 0%, var(--primary-800) 100%);
+    border-radius: var(--radius-2xl);
+    color: var(--white);
+    box-shadow: var(--shadow-2xl);
+}
+
+.cta__content {
+    max-width: 500px;
+}
+
+.cta__title {
+    font-size: var(--text-3xl);
+    color: var(--white);
+    margin-bottom: var(--space-4);
+}
+
+.cta__description {
+    font-size: var(--text-lg);
+    color: var(--primary-100);
+    margin-bottom: var(--space-8);
+}
+
+.cta__buttons {
+    display: flex;
+    gap: var(--space-4);
+}
+
+.cta__visual {
+    font-size: 120px;
+    line-height: 1;
+    opacity: 0.8;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .features__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonials__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .features__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .popular-turfs__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta__card {
+        flex-direction: column;
+        text-align: center;
+        padding: var(--space-8);
+    }
+
+    .cta__buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .cta__visual {
+        font-size: 80px;
+        order: -1;
+    }
+}

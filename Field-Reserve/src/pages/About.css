@@ -1,0 +1,367 @@
+/* ===== ABOUT PAGE STYLES ===== */
+
+.about-page {
+    overflow-x: hidden;
+}
+
+/* Hero */
+.about-hero {
+    padding: var(--space-32) 0 var(--space-16);
+    background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-primary) 100%);
+    text-align: center;
+}
+
+.about-hero__badge {
+    margin-bottom: var(--space-4);
+}
+
+.about-hero__title {
+    font-size: var(--text-5xl);
+    max-width: 800px;
+    margin: 0 auto var(--space-6);
+}
+
+.about-hero__subtitle {
+    font-size: var(--text-xl);
+    color: var(--text-tertiary);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Story Section */
+.about-story__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-16);
+    align-items: center;
+}
+
+.about-story__image {
+    position: relative;
+}
+
+.about-story__image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-xl);
+}
+
+.about-story__image-badge {
+    position: absolute;
+    bottom: var(--space-6);
+    right: var(--space-6);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5);
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--card-shadow);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+}
+
+.about-story__image-badge span:first-child {
+    font-size: var(--text-2xl);
+}
+
+.about-story__content h2 {
+    margin-bottom: var(--space-6);
+}
+
+.about-story__content p {
+    margin-bottom: var(--space-4);
+    line-height: 1.8;
+}
+
+.about-story__values {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin-top: var(--space-8);
+}
+
+.about-story__value {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+    padding: var(--space-4);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-lg);
+}
+
+.about-story__value-icon {
+    font-size: var(--text-2xl);
+}
+
+.about-story__value h4 {
+    font-size: var(--text-base);
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+}
+
+.about-story__value p {
+    font-size: var(--text-sm);
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+/* Stats */
+.about-stats {
+    background: linear-gradient(135deg, var(--primary-600) 0%, var(--primary-800) 100%);
+    color: var(--white);
+}
+
+.about-stats__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-8);
+    text-align: center;
+}
+
+.about-stats__item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.about-stats__value {
+    font-family: var(--font-heading);
+    font-size: var(--text-5xl);
+    font-weight: var(--font-bold);
+}
+
+.about-stats__label {
+    font-size: var(--text-base);
+    color: var(--primary-100);
+}
+
+/* Team */
+.about-team__header {
+    text-align: center;
+    margin-bottom: var(--space-12);
+}
+
+.about-team__header h2 {
+    margin-bottom: var(--space-3);
+}
+
+.about-team__header p {
+    font-size: var(--text-lg);
+    color: var(--text-tertiary);
+}
+
+.about-team__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+}
+
+.about-team__member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--card-shadow);
+    transition: all var(--transition-base);
+}
+
+.about-team__member:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.about-team__avatar {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    background: var(--primary-100);
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-4);
+}
+
+.about-team__name {
+    font-size: var(--text-lg);
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+}
+
+.about-team__role {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+}
+
+/* Partner */
+.about-partner {
+    background: var(--bg-tertiary);
+}
+
+.about-partner__card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-8);
+    padding: var(--space-12);
+    background: var(--bg-card);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--card-shadow);
+}
+
+.about-partner__content {
+    max-width: 500px;
+}
+
+.about-partner__content h2 {
+    margin-bottom: var(--space-4);
+}
+
+.about-partner__content>p {
+    margin-bottom: var(--space-6);
+}
+
+.about-partner__benefits {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+    margin-bottom: var(--space-8);
+}
+
+.about-partner__benefits li {
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+}
+
+.about-partner__visual {
+    font-size: 120px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Contact */
+.about-contact__header {
+    text-align: center;
+    margin-bottom: var(--space-12);
+}
+
+.about-contact__header h2 {
+    margin-bottom: var(--space-3);
+}
+
+.about-contact__header p {
+    font-size: var(--text-lg);
+    color: var(--text-tertiary);
+}
+
+.about-contact__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+}
+
+.about-contact__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--card-shadow);
+    text-decoration: none;
+    color: inherit;
+    transition: all var(--transition-base);
+}
+
+.about-contact__card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.about-contact__icon {
+    font-size: 48px;
+    margin-bottom: var(--space-4);
+}
+
+.about-contact__card h4 {
+    font-size: var(--text-lg);
+    color: var(--text-primary);
+    margin-bottom: var(--space-2);
+}
+
+.about-contact__card p {
+    font-size: var(--text-sm);
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about-hero__title {
+        font-size: var(--text-4xl);
+    }
+
+    .about-story__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-8);
+    }
+
+    .about-stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-team__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-partner__card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-partner__benefits {
+        justify-items: center;
+    }
+
+    .about-partner__visual {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: var(--space-24) 0 var(--space-12);
+    }
+
+    .about-hero__title {
+        font-size: var(--text-3xl);
+    }
+
+    .about-stats__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-6);
+    }
+
+    .about-stats__value {
+        font-size: var(--text-4xl);
+    }
+
+    .about-team__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-partner__benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .about-contact__grid {
+        grid-template-columns: 1fr;
+    }
+}
